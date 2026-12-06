@@ -1,0 +1,6026 @@
+{
+  "a": {
+    "main": [
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.13613533973693848,
+        "not_found": false,
+        "seed": 0,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1471097469329834,
+        "not_found": false,
+        "seed": 1,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13687610626220703,
+        "not_found": false,
+        "seed": 2,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.0753324031829834,
+        "not_found": false,
+        "seed": 3,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.17711806297302246,
+        "not_found": false,
+        "seed": 4,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15934443473815918,
+        "not_found": false,
+        "seed": 5,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.12989592552185059,
+        "not_found": false,
+        "seed": 6,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.15827560424804688,
+        "not_found": false,
+        "seed": 7,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16130328178405762,
+        "not_found": false,
+        "seed": 8,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06644964218139648,
+        "not_found": false,
+        "seed": 9,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06968188285827637,
+        "not_found": false,
+        "seed": 10,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05830860137939453,
+        "not_found": false,
+        "seed": 11,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.13776516914367676,
+        "not_found": false,
+        "seed": 12,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.12399721145629883,
+        "not_found": false,
+        "seed": 13,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.17727971076965332,
+        "not_found": false,
+        "seed": 14,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16509413719177246,
+        "not_found": false,
+        "seed": 15,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.16426372528076172,
+        "not_found": false,
+        "seed": 16,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.13963699340820312,
+        "not_found": false,
+        "seed": 17,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.17403745651245117,
+        "not_found": false,
+        "seed": 18,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06495261192321777,
+        "not_found": false,
+        "seed": 19,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.0682821273803711,
+        "not_found": false,
+        "seed": 20,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06145215034484863,
+        "not_found": false,
+        "seed": 21,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06759977340698242,
+        "not_found": false,
+        "seed": 22,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13660740852355957,
+        "not_found": false,
+        "seed": 23,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.11251592636108398,
+        "not_found": false,
+        "seed": 24,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.14441847801208496,
+        "not_found": false,
+        "seed": 25,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.15525007247924805,
+        "not_found": false,
+        "seed": 26,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1174466609954834,
+        "not_found": false,
+        "seed": 27,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05729341506958008,
+        "not_found": false,
+        "seed": 28,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.15580058097839355,
+        "not_found": false,
+        "seed": 29,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06694245338439941,
+        "not_found": false,
+        "seed": 30,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.11309146881103516,
+        "not_found": false,
+        "seed": 31,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.120880126953125,
+        "not_found": false,
+        "seed": 32,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.07121610641479492,
+        "not_found": false,
+        "seed": 33,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13387656211853027,
+        "not_found": false,
+        "seed": 34,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1485886573791504,
+        "not_found": false,
+        "seed": 35,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06042838096618652,
+        "not_found": false,
+        "seed": 36,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.14216828346252441,
+        "not_found": false,
+        "seed": 37,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.15277409553527832,
+        "not_found": false,
+        "seed": 38,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06080484390258789,
+        "not_found": false,
+        "seed": 39,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05698418617248535,
+        "not_found": false,
+        "seed": 40,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.13297247886657715,
+        "not_found": false,
+        "seed": 41,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.11392354965209961,
+        "not_found": false,
+        "seed": 42,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05888223648071289,
+        "not_found": false,
+        "seed": 43,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1546778678894043,
+        "not_found": false,
+        "seed": 44,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.16678142547607422,
+        "not_found": false,
+        "seed": 45,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.14883995056152344,
+        "not_found": false,
+        "seed": 46,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.18572449684143066,
+        "not_found": false,
+        "seed": 47,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05870866775512695,
+        "not_found": false,
+        "seed": 48,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.14401888847351074,
+        "not_found": false,
+        "seed": 49,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      }
+    ],
+    "summary": {
+      "n": 50,
+      "success_rate": 0.56,
+      "sort_accuracy": 0.9333333333333333,
+      "mean_time_s": 2.8633333333333337,
+      "median_time_s": 3.4583333333333335,
+      "counts": {
+        "success": 28,
+        "wrong_object": 2,
+        "grasp_miss": 17,
+        "drop": 3,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    },
+    "generalisation": [
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.08782505989074707,
+        "not_found": false,
+        "seed": 100,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12813830375671387,
+        "not_found": false,
+        "seed": 101,
+        "instruction": {
+          "color": "green",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05923914909362793,
+        "not_found": false,
+        "seed": 102,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.2028801441192627,
+        "not_found": false,
+        "seed": 103,
+        "instruction": {
+          "color": "red",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.19190239906311035,
+        "not_found": false,
+        "seed": 104,
+        "instruction": {
+          "color": "red",
+          "shape": "cone",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13241791725158691,
+        "not_found": false,
+        "seed": 105,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.18330168724060059,
+        "not_found": false,
+        "seed": 106,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16775989532470703,
+        "not_found": false,
+        "seed": 107,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.15138030052185059,
+        "not_found": false,
+        "seed": 108,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.23871254920959473,
+        "not_found": false,
+        "seed": 109,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.16455078125,
+        "not_found": false,
+        "seed": 110,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05928206443786621,
+        "not_found": false,
+        "seed": 111,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.19180750846862793,
+        "not_found": false,
+        "seed": 112,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1084280014038086,
+        "not_found": false,
+        "seed": 113,
+        "instruction": {
+          "color": "red",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.17219758033752441,
+        "not_found": false,
+        "seed": 114,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.09336018562316895,
+        "not_found": false,
+        "seed": 115,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06594133377075195,
+        "not_found": false,
+        "seed": 116,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.16270017623901367,
+        "not_found": false,
+        "seed": 117,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06452369689941406,
+        "not_found": false,
+        "seed": 118,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.08557415008544922,
+        "not_found": false,
+        "seed": 119,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      }
+    ],
+    "gen_summary": {
+      "n": 20,
+      "success_rate": 0.5,
+      "sort_accuracy": 0.7692307692307693,
+      "mean_time_s": 2.845833333333334,
+      "median_time_s": 3.4583333333333335,
+      "counts": {
+        "success": 10,
+        "wrong_object": 3,
+        "grasp_miss": 7,
+        "drop": 0,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    }
+  },
+  "b": {
+    "main": [
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.31169891357421875,
+        "not_found": false,
+        "seed": 0,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.22239208221435547,
+        "not_found": false,
+        "seed": 1,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.09975647926330566,
+        "not_found": false,
+        "seed": 2,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05988764762878418,
+        "not_found": false,
+        "seed": 3,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06784629821777344,
+        "not_found": false,
+        "seed": 4,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.07365727424621582,
+        "not_found": false,
+        "seed": 5,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06967997550964355,
+        "not_found": false,
+        "seed": 6,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.09296870231628418,
+        "not_found": false,
+        "seed": 7,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.13293242454528809,
+        "not_found": false,
+        "seed": 8,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06336617469787598,
+        "not_found": false,
+        "seed": 9,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.07036709785461426,
+        "not_found": false,
+        "seed": 10,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.15271306037902832,
+        "not_found": false,
+        "seed": 11,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05287480354309082,
+        "not_found": false,
+        "seed": 12,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.17204570770263672,
+        "not_found": false,
+        "seed": 13,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06756758689880371,
+        "not_found": false,
+        "seed": 14,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.07334733009338379,
+        "not_found": false,
+        "seed": 15,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05099797248840332,
+        "not_found": false,
+        "seed": 16,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06441354751586914,
+        "not_found": false,
+        "seed": 17,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06567549705505371,
+        "not_found": false,
+        "seed": 18,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.15480637550354004,
+        "not_found": false,
+        "seed": 19,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.07108807563781738,
+        "not_found": false,
+        "seed": 20,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05614590644836426,
+        "not_found": false,
+        "seed": 21,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06858062744140625,
+        "not_found": false,
+        "seed": 22,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.19547700881958008,
+        "not_found": false,
+        "seed": 23,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.054337501525878906,
+        "not_found": false,
+        "seed": 24,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.1596508026123047,
+        "not_found": false,
+        "seed": 25,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05655384063720703,
+        "not_found": false,
+        "seed": 26,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15029668807983398,
+        "not_found": false,
+        "seed": 27,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.09282374382019043,
+        "not_found": false,
+        "seed": 28,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.08475470542907715,
+        "not_found": false,
+        "seed": 29,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.058187007904052734,
+        "not_found": false,
+        "seed": 30,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05052304267883301,
+        "not_found": false,
+        "seed": 31,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06189846992492676,
+        "not_found": false,
+        "seed": 32,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06113553047180176,
+        "not_found": false,
+        "seed": 33,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05490875244140625,
+        "not_found": false,
+        "seed": 34,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05488896369934082,
+        "not_found": false,
+        "seed": 35,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.161513090133667,
+        "not_found": false,
+        "seed": 36,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12005901336669922,
+        "not_found": false,
+        "seed": 37,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.2708308696746826,
+        "not_found": false,
+        "seed": 38,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06187844276428223,
+        "not_found": false,
+        "seed": 39,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06697678565979004,
+        "not_found": false,
+        "seed": 40,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05874228477478027,
+        "not_found": false,
+        "seed": 41,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.05564141273498535,
+        "not_found": false,
+        "seed": 42,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.27411603927612305,
+        "not_found": false,
+        "seed": 43,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06627964973449707,
+        "not_found": false,
+        "seed": 44,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.08291268348693848,
+        "not_found": false,
+        "seed": 45,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.17118120193481445,
+        "not_found": false,
+        "seed": 46,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.059728145599365234,
+        "not_found": false,
+        "seed": 47,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06521415710449219,
+        "not_found": false,
+        "seed": 48,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14253544807434082,
+        "not_found": false,
+        "seed": 49,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      }
+    ],
+    "summary": {
+      "n": 50,
+      "success_rate": 0.14,
+      "sort_accuracy": 0.6363636363636364,
+      "mean_time_s": 2.0933333333333333,
+      "median_time_s": 1.7083333333333333,
+      "counts": {
+        "success": 7,
+        "wrong_object": 4,
+        "grasp_miss": 39,
+        "drop": 0,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    },
+    "generalisation": [
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.09051799774169922,
+        "not_found": false,
+        "seed": 100,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.0507657527923584,
+        "not_found": false,
+        "seed": 101,
+        "instruction": {
+          "color": "green",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.1405045986175537,
+        "not_found": false,
+        "seed": 102,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.12046670913696289,
+        "not_found": false,
+        "seed": 103,
+        "instruction": {
+          "color": "red",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.10241317749023438,
+        "not_found": false,
+        "seed": 104,
+        "instruction": {
+          "color": "red",
+          "shape": "cone",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.12804222106933594,
+        "not_found": false,
+        "seed": 105,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.0806581974029541,
+        "not_found": false,
+        "seed": 106,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.18159055709838867,
+        "not_found": false,
+        "seed": 107,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.11208653450012207,
+        "not_found": false,
+        "seed": 108,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.10373401641845703,
+        "not_found": false,
+        "seed": 109,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.10233283042907715,
+        "not_found": false,
+        "seed": 110,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.07487893104553223,
+        "not_found": false,
+        "seed": 111,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.10213947296142578,
+        "not_found": false,
+        "seed": 112,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.04621267318725586,
+        "not_found": false,
+        "seed": 113,
+        "instruction": {
+          "color": "red",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06728959083557129,
+        "not_found": false,
+        "seed": 114,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.12991070747375488,
+        "not_found": false,
+        "seed": 115,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.0785989761352539,
+        "not_found": false,
+        "seed": 116,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.16463470458984375,
+        "not_found": false,
+        "seed": 117,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.14776182174682617,
+        "not_found": false,
+        "seed": 118,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.19281435012817383,
+        "not_found": false,
+        "seed": 119,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      }
+    ],
+    "gen_summary": {
+      "n": 20,
+      "success_rate": 0.1,
+      "sort_accuracy": 0.6666666666666666,
+      "mean_time_s": 2.0583333333333336,
+      "median_time_s": 1.7083333333333333,
+      "counts": {
+        "success": 2,
+        "wrong_object": 1,
+        "grasp_miss": 16,
+        "drop": 1,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    }
+  },
+  "c": {
+    "main": [
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.2339611053466797,
+        "not_found": false,
+        "seed": 0,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.14444303512573242,
+        "not_found": false,
+        "seed": 1,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.14833974838256836,
+        "not_found": false,
+        "seed": 2,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.29747867584228516,
+        "not_found": false,
+        "seed": 3,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.4264950752258301,
+        "not_found": false,
+        "seed": 4,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.24459528923034668,
+        "not_found": false,
+        "seed": 5,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.16468262672424316,
+        "not_found": false,
+        "seed": 6,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.2302989959716797,
+        "not_found": false,
+        "seed": 7,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.1266944408416748,
+        "not_found": false,
+        "seed": 8,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.1710348129272461,
+        "not_found": false,
+        "seed": 9,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.20627164840698242,
+        "not_found": false,
+        "seed": 10,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1576213836669922,
+        "not_found": false,
+        "seed": 11,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.12915468215942383,
+        "not_found": false,
+        "seed": 12,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.22495746612548828,
+        "not_found": false,
+        "seed": 13,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.18556785583496094,
+        "not_found": false,
+        "seed": 14,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.17229104042053223,
+        "not_found": false,
+        "seed": 15,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.13743257522583008,
+        "not_found": false,
+        "seed": 16,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.16561436653137207,
+        "not_found": false,
+        "seed": 17,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.18118619918823242,
+        "not_found": false,
+        "seed": 18,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.17041420936584473,
+        "not_found": false,
+        "seed": 19,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.22002482414245605,
+        "not_found": false,
+        "seed": 20,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.19533371925354004,
+        "not_found": false,
+        "seed": 21,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.22315359115600586,
+        "not_found": false,
+        "seed": 22,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.28069519996643066,
+        "not_found": false,
+        "seed": 23,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.14775514602661133,
+        "not_found": false,
+        "seed": 24,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.29383182525634766,
+        "not_found": false,
+        "seed": 25,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.2658536434173584,
+        "not_found": false,
+        "seed": 26,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.11641263961791992,
+        "not_found": false,
+        "seed": 27,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.20354843139648438,
+        "not_found": false,
+        "seed": 28,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.34931159019470215,
+        "not_found": false,
+        "seed": 29,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.37207722663879395,
+        "not_found": false,
+        "seed": 30,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.4396970272064209,
+        "not_found": false,
+        "seed": 31,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.21766376495361328,
+        "not_found": false,
+        "seed": 32,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.4021158218383789,
+        "not_found": false,
+        "seed": 33,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.36131787300109863,
+        "not_found": false,
+        "seed": 34,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.30253076553344727,
+        "not_found": false,
+        "seed": 35,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.18846654891967773,
+        "not_found": false,
+        "seed": 36,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.13991141319274902,
+        "not_found": false,
+        "seed": 37,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16553592681884766,
+        "not_found": false,
+        "seed": 38,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.16803884506225586,
+        "not_found": false,
+        "seed": 39,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.17091774940490723,
+        "not_found": false,
+        "seed": 40,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.42966532707214355,
+        "not_found": false,
+        "seed": 41,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.3493943214416504,
+        "not_found": false,
+        "seed": 42,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.23227214813232422,
+        "not_found": false,
+        "seed": 43,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.40961146354675293,
+        "not_found": false,
+        "seed": 44,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.2505300045013428,
+        "not_found": false,
+        "seed": 45,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.476776123046875,
+        "not_found": false,
+        "seed": 46,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.3804926872253418,
+        "not_found": false,
+        "seed": 47,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.21947479248046875,
+        "not_found": false,
+        "seed": 48,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14229440689086914,
+        "not_found": false,
+        "seed": 49,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      }
+    ],
+    "summary": {
+      "n": 50,
+      "success_rate": 0.14,
+      "sort_accuracy": 0.6363636363636364,
+      "mean_time_s": 4.758333333333333,
+      "median_time_s": 5.125,
+      "counts": {
+        "success": 7,
+        "wrong_object": 4,
+        "grasp_miss": 39,
+        "drop": 0,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 39,
+      "recovery_rate": 0.0,
+      "not_found": 0
+    },
+    "generalisation": [
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.23552513122558594,
+        "not_found": false,
+        "seed": 100,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.16619324684143066,
+        "not_found": false,
+        "seed": 101,
+        "instruction": {
+          "color": "green",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.15925908088684082,
+        "not_found": false,
+        "seed": 102,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.27433323860168457,
+        "not_found": false,
+        "seed": 103,
+        "instruction": {
+          "color": "red",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.2591547966003418,
+        "not_found": false,
+        "seed": 104,
+        "instruction": {
+          "color": "red",
+          "shape": "cone",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.13412761688232422,
+        "not_found": false,
+        "seed": 105,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.26782965660095215,
+        "not_found": false,
+        "seed": 106,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.18070197105407715,
+        "not_found": false,
+        "seed": 107,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.16668915748596191,
+        "not_found": false,
+        "seed": 108,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.3080136775970459,
+        "not_found": false,
+        "seed": 109,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.1764378547668457,
+        "not_found": false,
+        "seed": 110,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.14697575569152832,
+        "not_found": false,
+        "seed": 111,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.20876097679138184,
+        "not_found": false,
+        "seed": 112,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.1244211196899414,
+        "not_found": false,
+        "seed": 113,
+        "instruction": {
+          "color": "red",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.13176608085632324,
+        "not_found": false,
+        "seed": 114,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.274914026260376,
+        "not_found": false,
+        "seed": 115,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.14911413192749023,
+        "not_found": false,
+        "seed": 116,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1611945629119873,
+        "not_found": false,
+        "seed": 117,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12927985191345215,
+        "not_found": false,
+        "seed": 118,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.20748472213745117,
+        "not_found": false,
+        "seed": 119,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      }
+    ],
+    "gen_summary": {
+      "n": 20,
+      "success_rate": 0.1,
+      "sort_accuracy": 0.6666666666666666,
+      "mean_time_s": 4.791666666666666,
+      "median_time_s": 5.125,
+      "counts": {
+        "success": 2,
+        "wrong_object": 1,
+        "grasp_miss": 16,
+        "drop": 1,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 16,
+      "recovery_rate": 0.0,
+      "not_found": 0
+    }
+  },
+  "d": {
+    "main": [
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14522457122802734,
+        "not_found": false,
+        "seed": 0,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13457107543945312,
+        "not_found": false,
+        "seed": 1,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.12465953826904297,
+        "not_found": false,
+        "seed": 2,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.15549135208129883,
+        "not_found": false,
+        "seed": 3,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1625509262084961,
+        "not_found": false,
+        "seed": 4,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1505441665649414,
+        "not_found": false,
+        "seed": 5,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.12437939643859863,
+        "not_found": false,
+        "seed": 6,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1841115951538086,
+        "not_found": false,
+        "seed": 7,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1435551643371582,
+        "not_found": false,
+        "seed": 8,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.1521463394165039,
+        "not_found": false,
+        "seed": 9,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.13226914405822754,
+        "not_found": false,
+        "seed": 10,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1312565803527832,
+        "not_found": false,
+        "seed": 11,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.12642359733581543,
+        "not_found": false,
+        "seed": 12,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.12303853034973145,
+        "not_found": false,
+        "seed": 13,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.14012932777404785,
+        "not_found": false,
+        "seed": 14,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1649942398071289,
+        "not_found": false,
+        "seed": 15,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1416187286376953,
+        "not_found": false,
+        "seed": 16,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.14970159530639648,
+        "not_found": false,
+        "seed": 17,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.15094351768493652,
+        "not_found": false,
+        "seed": 18,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14349627494812012,
+        "not_found": false,
+        "seed": 19,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14057111740112305,
+        "not_found": false,
+        "seed": 20,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.126417875289917,
+        "not_found": false,
+        "seed": 21,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.15584826469421387,
+        "not_found": false,
+        "seed": 22,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14394783973693848,
+        "not_found": false,
+        "seed": 23,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1184546947479248,
+        "not_found": false,
+        "seed": 24,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1792004108428955,
+        "not_found": false,
+        "seed": 25,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.15151309967041016,
+        "not_found": false,
+        "seed": 26,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1152794361114502,
+        "not_found": false,
+        "seed": 27,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.13953089714050293,
+        "not_found": false,
+        "seed": 28,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16080880165100098,
+        "not_found": false,
+        "seed": 29,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.13292193412780762,
+        "not_found": false,
+        "seed": 30,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1184854507446289,
+        "not_found": false,
+        "seed": 31,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.12555956840515137,
+        "not_found": false,
+        "seed": 32,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.1425929069519043,
+        "not_found": false,
+        "seed": 33,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1273496150970459,
+        "not_found": false,
+        "seed": 34,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13670682907104492,
+        "not_found": false,
+        "seed": 35,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13217973709106445,
+        "not_found": false,
+        "seed": 36,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1452646255493164,
+        "not_found": false,
+        "seed": 37,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.14654159545898438,
+        "not_found": false,
+        "seed": 38,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.11605477333068848,
+        "not_found": false,
+        "seed": 39,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.06396794319152832,
+        "not_found": false,
+        "seed": 40,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.13495516777038574,
+        "not_found": false,
+        "seed": 41,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.10962843894958496,
+        "not_found": false,
+        "seed": 42,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.11964106559753418,
+        "not_found": false,
+        "seed": 43,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15714073181152344,
+        "not_found": false,
+        "seed": 44,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.1677684783935547,
+        "not_found": false,
+        "seed": 45,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.19567513465881348,
+        "not_found": false,
+        "seed": 46,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15438413619995117,
+        "not_found": false,
+        "seed": 47,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.13406991958618164,
+        "not_found": false,
+        "seed": 48,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16188311576843262,
+        "not_found": false,
+        "seed": 49,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      }
+    ],
+    "summary": {
+      "n": 50,
+      "success_rate": 0.88,
+      "sort_accuracy": 0.9166666666666666,
+      "mean_time_s": 3.423333333333334,
+      "median_time_s": 3.4583333333333335,
+      "counts": {
+        "success": 44,
+        "wrong_object": 4,
+        "grasp_miss": 1,
+        "drop": 1,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    },
+    "generalisation": [
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.18657302856445312,
+        "not_found": false,
+        "seed": 100,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12139058113098145,
+        "not_found": false,
+        "seed": 101,
+        "instruction": {
+          "color": "green",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.13858294486999512,
+        "not_found": false,
+        "seed": 102,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.2301042079925537,
+        "not_found": false,
+        "seed": 103,
+        "instruction": {
+          "color": "red",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.19542312622070312,
+        "not_found": false,
+        "seed": 104,
+        "instruction": {
+          "color": "red",
+          "shape": "cone",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13270926475524902,
+        "not_found": false,
+        "seed": 105,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.18461179733276367,
+        "not_found": false,
+        "seed": 106,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16361355781555176,
+        "not_found": false,
+        "seed": 107,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1509838104248047,
+        "not_found": false,
+        "seed": 108,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.23897981643676758,
+        "not_found": false,
+        "seed": 109,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1478278636932373,
+        "not_found": false,
+        "seed": 110,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.13067841529846191,
+        "not_found": false,
+        "seed": 111,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.18064427375793457,
+        "not_found": false,
+        "seed": 112,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.10814023017883301,
+        "not_found": false,
+        "seed": 113,
+        "instruction": {
+          "color": "red",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.12742257118225098,
+        "not_found": false,
+        "seed": 114,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.18826818466186523,
+        "not_found": false,
+        "seed": 115,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.1397559642791748,
+        "not_found": false,
+        "seed": 116,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.16611671447753906,
+        "not_found": false,
+        "seed": 117,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.13634061813354492,
+        "not_found": false,
+        "seed": 118,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1844649314880371,
+        "not_found": false,
+        "seed": 119,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      }
+    ],
+    "gen_summary": {
+      "n": 20,
+      "success_rate": 0.85,
+      "sort_accuracy": 0.85,
+      "mean_time_s": 3.4583333333333335,
+      "median_time_s": 3.4583333333333335,
+      "counts": {
+        "success": 17,
+        "wrong_object": 3,
+        "grasp_miss": 0,
+        "drop": 0,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    }
+  },
+  "e": {
+    "main": [
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1670079231262207,
+        "not_found": false,
+        "seed": 0,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14572811126708984,
+        "not_found": false,
+        "seed": 1,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.12393641471862793,
+        "not_found": false,
+        "seed": 2,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.16111493110656738,
+        "not_found": false,
+        "seed": 3,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.16797995567321777,
+        "not_found": false,
+        "seed": 4,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15143513679504395,
+        "not_found": false,
+        "seed": 5,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.12739968299865723,
+        "not_found": false,
+        "seed": 6,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.15111327171325684,
+        "not_found": false,
+        "seed": 7,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1408398151397705,
+        "not_found": false,
+        "seed": 8,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.16142058372497559,
+        "not_found": false,
+        "seed": 9,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.13348841667175293,
+        "not_found": false,
+        "seed": 10,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1307697296142578,
+        "not_found": false,
+        "seed": 11,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1417560577392578,
+        "not_found": false,
+        "seed": 12,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.1217193603515625,
+        "not_found": false,
+        "seed": 13,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.17785000801086426,
+        "not_found": false,
+        "seed": 14,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.21095681190490723,
+        "not_found": false,
+        "seed": 15,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.14927935600280762,
+        "not_found": false,
+        "seed": 16,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1557478904724121,
+        "not_found": false,
+        "seed": 17,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.18053770065307617,
+        "not_found": false,
+        "seed": 18,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14508533477783203,
+        "not_found": false,
+        "seed": 19,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1441812515258789,
+        "not_found": false,
+        "seed": 20,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.12874245643615723,
+        "not_found": false,
+        "seed": 21,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.16174769401550293,
+        "not_found": false,
+        "seed": 22,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.15294671058654785,
+        "not_found": false,
+        "seed": 23,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.11900734901428223,
+        "not_found": false,
+        "seed": 24,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16101431846618652,
+        "not_found": false,
+        "seed": 25,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.14450716972351074,
+        "not_found": false,
+        "seed": 26,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1109778881072998,
+        "not_found": false,
+        "seed": 27,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15106201171875,
+        "not_found": false,
+        "seed": 28,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.17077350616455078,
+        "not_found": false,
+        "seed": 29,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1312108039855957,
+        "not_found": false,
+        "seed": 30,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.11366915702819824,
+        "not_found": false,
+        "seed": 31,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.12618660926818848,
+        "not_found": false,
+        "seed": 32,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "drop",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.15342044830322266,
+        "not_found": false,
+        "seed": 33,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.1305527687072754,
+        "not_found": false,
+        "seed": 34,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14091110229492188,
+        "not_found": false,
+        "seed": 35,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.13204216957092285,
+        "not_found": false,
+        "seed": 36,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12198758125305176,
+        "not_found": false,
+        "seed": 37,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.13868474960327148,
+        "not_found": false,
+        "seed": 38,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.11754941940307617,
+        "not_found": false,
+        "seed": 39,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "wall_s": 0.15316438674926758,
+        "not_found": false,
+        "seed": 40,
+        "instruction": {
+          "color": "blue",
+          "shape": "cube",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.13840103149414062,
+        "not_found": false,
+        "seed": 41,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.17463397979736328,
+        "not_found": false,
+        "seed": 42,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12373232841491699,
+        "not_found": false,
+        "seed": 43,
+        "instruction": {
+          "color": "yellow",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.15494561195373535,
+        "not_found": false,
+        "seed": 44,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.15805935859680176,
+        "not_found": false,
+        "seed": 45,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.148162841796875,
+        "not_found": false,
+        "seed": 46,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.13328003883361816,
+        "not_found": false,
+        "seed": 47,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.12547755241394043,
+        "not_found": false,
+        "seed": 48,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1316821575164795,
+        "not_found": false,
+        "seed": 49,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      }
+    ],
+    "summary": {
+      "n": 50,
+      "success_rate": 0.88,
+      "sort_accuracy": 0.9166666666666666,
+      "mean_time_s": 3.4916666666666676,
+      "median_time_s": 3.4583333333333335,
+      "counts": {
+        "success": 44,
+        "wrong_object": 4,
+        "grasp_miss": 1,
+        "drop": 1,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 1,
+      "recovery_rate": 0.0,
+      "not_found": 0
+    },
+    "generalisation": [
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.1978302001953125,
+        "not_found": false,
+        "seed": 100,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.12009620666503906,
+        "not_found": false,
+        "seed": 101,
+        "instruction": {
+          "color": "green",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "wall_s": 0.14050912857055664,
+        "not_found": false,
+        "seed": 102,
+        "instruction": {
+          "color": "blue",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.1965010166168213,
+        "not_found": false,
+        "seed": 103,
+        "instruction": {
+          "color": "red",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 17,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 17,
+        "wall_s": 0.19641709327697754,
+        "not_found": false,
+        "seed": 104,
+        "instruction": {
+          "color": "red",
+          "shape": "cone",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14500665664672852,
+        "not_found": false,
+        "seed": 105,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.18608903884887695,
+        "not_found": false,
+        "seed": 106,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.16708040237426758,
+        "not_found": false,
+        "seed": 107,
+        "instruction": {
+          "color": "yellow",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.14801764488220215,
+        "not_found": false,
+        "seed": 108,
+        "instruction": {
+          "color": "green",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.25475502014160156,
+        "not_found": false,
+        "seed": 109,
+        "instruction": {
+          "color": "red",
+          "shape": "cube",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.14375543594360352,
+        "not_found": false,
+        "seed": 110,
+        "instruction": {
+          "color": "green",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.12709689140319824,
+        "not_found": false,
+        "seed": 111,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 13,
+        "outcome": "wrong_object",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 13,
+        "wall_s": 0.18107390403747559,
+        "not_found": false,
+        "seed": 112,
+        "instruction": {
+          "color": "green",
+          "shape": "cone",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.10103201866149902,
+        "not_found": false,
+        "seed": 113,
+        "instruction": {
+          "color": "red",
+          "shape": "sphere",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1231083869934082,
+        "not_found": false,
+        "seed": 114,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.17779016494750977,
+        "not_found": false,
+        "seed": 115,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 15,
+        "wall_s": 0.14096999168395996,
+        "not_found": false,
+        "seed": 116,
+        "instruction": {
+          "color": "red",
+          "shape": "cylinder",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.16094613075256348,
+        "not_found": false,
+        "seed": 117,
+        "instruction": {
+          "color": "yellow",
+          "shape": "capsule",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "wall_s": 0.1316204071044922,
+        "not_found": false,
+        "seed": 118,
+        "instruction": {
+          "color": "blue",
+          "shape": "sphere",
+          "bin": "right"
+        }
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 14,
+        "wall_s": 0.17632269859313965,
+        "not_found": false,
+        "seed": 119,
+        "instruction": {
+          "color": "green",
+          "shape": "cylinder",
+          "bin": "left"
+        }
+      }
+    ],
+    "gen_summary": {
+      "n": 20,
+      "success_rate": 0.85,
+      "sort_accuracy": 0.85,
+      "mean_time_s": 3.4583333333333335,
+      "median_time_s": 3.4583333333333335,
+      "counts": {
+        "success": 17,
+        "wrong_object": 3,
+        "grasp_miss": 0,
+        "drop": 0,
+        "wrong_bin": 0
+      },
+      "recovered_trials": 0,
+      "trials_with_retry": 0,
+      "recovery_rate": null,
+      "not_found": 0
+    }
+  }
+}
