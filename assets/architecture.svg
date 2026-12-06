@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="860" height="420" fill="#ffffff"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">RoboPick: language-conditioned pick-and-sort</text>
+  <text x="430" y="56" text-anchor="middle" font-size="13" fill="#6b7280">PyBullet simulation, KUKA iiwa, RGB-D camera, two bins</text>
+
+  <!-- top row -->
+  <g font-size="13" fill="#1f2937">
+    <rect x="30" y="100" width="150" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="105" y="128" text-anchor="middle" font-weight="bold">Instruction</text>
+    <text x="105" y="148" text-anchor="middle">"pick the red cube</text>
+    <text x="105" y="164" text-anchor="middle">and place it left"</text>
+
+    <rect x="230" y="100" width="150" height="70" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+    <text x="305" y="128" text-anchor="middle" font-weight="bold">PyBullet env</text>
+    <text x="305" y="148" text-anchor="middle">KUKA iiwa, table,</text>
+    <text x="305" y="164" text-anchor="middle">4-6 objects, bins</text>
+
+    <rect x="430" y="100" width="150" height="70" rx="8" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="505" y="128" text-anchor="middle" font-weight="bold">Perception</text>
+    <text x="505" y="148" text-anchor="middle">colour + shape +</text>
+    <text x="505" y="164" text-anchor="middle">depth grasp pose</text>
+
+    <rect x="630" y="100" width="200" height="70" rx="8" fill="#fdf2f8" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="730" y="128" text-anchor="middle" font-weight="bold">Policy</text>
+    <text x="730" y="148" text-anchor="middle">scripted RGB / RGB-D, or</text>
+    <text x="730" y="164" text-anchor="middle">learned BC heatmap CNN</text>
+
+    <!-- bottom row, right to left -->
+    <rect x="630" y="230" width="200" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+    <text x="730" y="258" text-anchor="middle" font-weight="bold">Controller</text>
+    <text x="730" y="278" text-anchor="middle">IK waypoints, grasp,</text>
+    <text x="730" y="294" text-anchor="middle">retry up to 3 times</text>
+
+    <rect x="430" y="230" width="150" height="70" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+    <text x="505" y="258" text-anchor="middle" font-weight="bold">Outcome</text>
+    <text x="505" y="278" text-anchor="middle">success, wrong object,</text>
+    <text x="505" y="294" text-anchor="middle">miss, drop, wrong bin</text>
+
+    <rect x="230" y="230" width="150" height="70" rx="8" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="305" y="258" text-anchor="middle" font-weight="bold">Evaluation</text>
+    <text x="305" y="278" text-anchor="middle">50 trials x 3 conditions</text>
+    <text x="305" y="294" text-anchor="middle">+ 20 unseen-shape trials</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#4b5563" stroke-width="1.8" fill="none" marker-end="url(#arrow)">
+    <line x1="180" y1="135" x2="228" y2="135"/>
+    <line x1="380" y1="135" x2="428" y2="135"/>
+    <line x1="580" y1="135" x2="628" y2="135"/>
+    <line x1="730" y1="170" x2="730" y2="228"/>
+    <line x1="628" y1="265" x2="582" y2="265"/>
+    <line x1="428" y1="265" x2="382" y2="265"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+
+  <text x="430" y="350" text-anchor="middle" font-size="13" fill="#6b7280">Ablation: (a) RGB only, no recovery  (b) RGB-D, no recovery  (c) RGB-D with recovery</text>
+  <text x="430" y="372" text-anchor="middle" font-size="13" fill="#6b7280">Generalisation: 20 trials with capsule and cone, shapes never seen in development</text>
+  <text x="430" y="400" text-anchor="middle" font-size="12" fill="#9ca3af">Simulation only. The sim-to-real gap is not measured.</text>
+</svg>
