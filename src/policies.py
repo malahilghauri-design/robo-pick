@@ -25,11 +25,17 @@ def project_point(env, point):
     return float(u), float(v)
 
 
-def scripted_grasp(env, instruction, use_depth=True):
-    """Analytic perception: colour segmentation + depth geometry."""
+def scripted_grasp(env, instruction, use_depth=True, depth_cues=None):
+    """Analytic perception: colour segmentation + depth geometry.
+
+    `depth_cues` names the depth cues to use, one of "centre",
+    "height", "yaw". With None, `use_depth` decides: True means all
+    three cues, False means none.
+    """
     rgb, depth, seg = env.render()
     found = find_target(rgb, depth, env.unproject, instruction,
-                        use_depth=use_depth, seg=seg, robot_id=env.robot)
+                        use_depth=use_depth, seg=seg, robot_id=env.robot,
+                        depth_cues=depth_cues)
     if found is None:
         return None
     return {"x": found["x"], "y": found["y"], "z": found["z"],

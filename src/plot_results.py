@@ -15,6 +15,7 @@ LABELS = {
     "b": "b: BC\nRGB-D, no recovery",
     "c": "c: BC\nRGB-D + recovery",
     "d": "d: scripted\nRGB-D, no recovery",
+    "e": "e: scripted\nRGB-D + recovery",
 }
 OUTCOMES = ("success", "wrong_object", "grasp_miss", "drop", "wrong_bin")
 OUTCOME_LABELS = {"success": "success", "wrong_object": "wrong object",
@@ -31,7 +32,7 @@ def main():
     args = ap.parse_args()
     with open(args.eval) as fh:
         data = json.load(fh)
-    conds = [c for c in ("a", "b", "c", "d") if c in data]
+    conds = [c for c in ("a", "b", "c", "d", "e") if c in data]
     os.makedirs(args.outdir, exist_ok=True)
 
     # 1. success rate + sort accuracy, main vs generalisation

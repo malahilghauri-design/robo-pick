@@ -195,7 +195,7 @@ def classify_shape(blob, feats):
 
 
 def find_target(rgb, depth, unproject, instruction, use_depth=True,
-                seg=None, robot_id=None):
+                seg=None, robot_id=None, depth_cues=None):
     """Locate the object matching the instruction.
 
     Returns a dict with the grasp pose (x, y, z, yaw), the blob, the
@@ -203,7 +203,20 @@ def find_target(rgb, depth, unproject, instruction, use_depth=True,
     match fell back to colour only). Returns None if nothing is found.
     `seg`/`robot_id` let the robot mask out its own body from the image;
     blobs whose 3D centre falls outside the table workspace are ignored.
+
+    Depth is three separate cues, and each can be switched on alone:
+    "centre" takes the grasp x, y from the depth-derived 3D centre,
+    "height" takes the grasp z from the depth-derived object top, and
+    "yaw" takes the gripper yaw from the depth-derived PCA yaw. With
+    `depth_cues` given, only the named cues are used; the rest fall back
+    to the RGB-only behaviour (pixel centroid on the table plane, fixed
+    height, yaw 0). `use_depth=False` means no cue; `use_depth=True`
+    with no `depth_cues` means all three, as before.
     """
+    if depth_cues is None:
+        cues = {"centre", "height", "yaw"} if use_depth else set()
+    else:
+        cues = set(depth_cues)
     from env import WORKSPACE_X, WORKSPACE_Y
     colour = instruction["color"]
     shape = instruction["shape"]
@@ -230,22 +243,27 @@ def find_target(rgb, depth, unproject, instruction, use_depth=True,
     # biggest blob wins inside the pool (least occluded, most visible)
     blob, feats, pred = max(pool, key=lambda s: s[0]["area"])
     cx, cy, cz = feats["centre"]
-    if use_depth:
+    if "centre" in cues:
         gx, gy = float(cx), float(cy)
+        cz_out = float(cz)
+    else:
+        # RGB only: no depth centre, so use the pixel centroid mapped to
+        # the table plane (top-down centre point).
+        gx, gy, _gz = _pixel_to_table(float(blob["centroid"][0]),
+                                      float(blob["centroid"][1]),
+                                      depth, unproject)
+        cz_out = float(TABLE_TOP_Z + 0.03)
+    if "height" in cues:
         gz = float(feats["top"])
+    else:
+        gz = float(TABLE_TOP_Z + 0.03)
+    if "yaw" in cues:
         # the PCA yaw is only meaningful for clearly elongated objects
         yaw = float(feats["yaw"]) if feats["eig_ratio"] < 0.6 else 0.0
     else:
-        # RGB only: no depth, so assume the object sits on the table and
-        # ignore orientation (top-down centre point).
-        gx, gy = float(blob["centroid"][0]), float(blob["centroid"][1])
-        # convert the pixel centroid to a rough world position using the
-        # table plane: re-project with the table depth at that pixel
-        gx, gy, gz = _pixel_to_table(gx, gy, depth, unproject)
-        cz = float(TABLE_TOP_Z + 0.03)
         yaw = 0.0
     return {
-        "x": gx, "y": gy, "z": gz, "cz": float(cz), "yaw": yaw,
+        "x": gx, "y": gy, "z": gz, "cz": cz_out, "yaw": yaw,
         "blob": blob, "features": feats, "shape_pred": pred,
         "shape_matched": pred == shape, "fallback": not exact,
     }

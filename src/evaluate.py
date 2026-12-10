@@ -6,6 +6,11 @@ Conditions (same 50 randomised trials, fixed seeds, same scenes):
   c: behaviour cloning, RGB-D, with recovery (max 3 attempts)
 Control:
   d: scripted, RGB-D, no recovery (isolates depth from learning)
+  e: scripted, RGB-D, with recovery (extra control)
+Depth cues unbundled (one cue at a time, scripted, no recovery):
+  dh: depth for height only (grasp z from object top)
+  dc: depth for centre only (grasp x, y from depth-derived centre)
+  dy: depth for yaw only (oriented grasp yaw from depth PCA)
 Generalisation: 20 trials with unseen shapes (capsule, cone).
 """
 
@@ -47,6 +52,18 @@ def run_condition(env, model, condition, seeds, generalisation=False):
         elif condition == "e":
             fn = lambda: scripted_grasp(env, instruction, use_depth=True)
             attempts = 3
+        elif condition == "dh":
+            fn = lambda: scripted_grasp(env, instruction, use_depth=False,
+                                        depth_cues={"height"})
+            attempts = 1
+        elif condition == "dc":
+            fn = lambda: scripted_grasp(env, instruction, use_depth=False,
+                                        depth_cues={"centre"})
+            attempts = 1
+        elif condition == "dy":
+            fn = lambda: scripted_grasp(env, instruction, use_depth=False,
+                                        depth_cues={"yaw"})
+            attempts = 1
         else:  # pragma: no cover
             raise ValueError(condition)
         r = run_policy_trial(env, instruction, fn, max_attempts=attempts,
