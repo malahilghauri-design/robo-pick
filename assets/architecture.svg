@@ -38,7 +38,7 @@
 
     <rect x="230" y="230" width="150" height="70" rx="8" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
     <text x="305" y="258" text-anchor="middle" font-weight="bold">Evaluation</text>
-    <text x="305" y="278" text-anchor="middle">50 trials x 3 conditions</text>
+    <text x="305" y="278" text-anchor="middle">50 trials x 5 conditions</text>
     <text x="305" y="294" text-anchor="middle">+ 20 unseen-shape trials</text>
   </g>
 
@@ -57,7 +57,7 @@
     </marker>
   </defs>
 
-  <text x="430" y="350" text-anchor="middle" font-size="13" fill="#6b7280">Ablation: (a) RGB only, no recovery  (b) RGB-D, no recovery  (c) RGB-D with recovery</text>
+  <text x="430" y="350" text-anchor="middle" font-size="13" fill="#6b7280">Ablation: (a) scripted RGB (b) BC RGB-D (c) BC RGB-D + recovery (d) scripted RGB-D (e) scripted RGB-D + recovery</text>
   <text x="430" y="372" text-anchor="middle" font-size="13" fill="#6b7280">Generalisation: 20 trials with capsule and cone, shapes never seen in development</text>
   <text x="430" y="400" text-anchor="middle" font-size="12" fill="#9ca3af">Simulation only. The sim-to-real gap is not measured.</text>
 </svg>
