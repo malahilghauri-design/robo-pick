@@ -6,7 +6,7 @@ in simple student words. Total target: about 75 seconds.
 
 ## Shots
 
-1. (0-8 s) Wide shot of the table: the KUKA arm, 5 objects, two bins.
+1. (0-8 s) Wide shot of the table: the KUKA arm, the objects, two bins.
    Voiceover: "This is RoboPick. The robot gets a text instruction,
    like pick the red cube and place it in the left bin, and it has to
    find the right object among the clutter."
@@ -21,9 +21,12 @@ in simple student words. Total target: about 75 seconds.
    is really holding the object, and retries if the grasp misses."
 
 4. (40-55 s) The ablation chart (success rate bar chart).
-   Voiceover: "I tested three versions on the same 50 trials. RGB
-   only, RGB-D, and RGB-D with recovery. Depth and recovery both help,
-   and the learned policy is close to the scripted one."
+   Voiceover: "I tested five versions on the same 50 trials. RGB
+   only, the learned policy, the learned policy with recovery, RGB-D,
+   and RGB-D with recovery. Depth is what helps: RGB only succeeds in
+   0.56 of trials and RGB-D in 0.88. Recovery recovered zero trials,
+   and the learned policy only reaches 0.14, so those are honest
+   negative results."
 
 5. (55-70 s) The unseen-shape trial (capsule) and the failure chart.
    Voiceover: "On shapes it never saw, a capsule and a cone, the

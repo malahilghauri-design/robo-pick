@@ -2,6 +2,9 @@
 
 Language-conditioned pick-and-sort in cluttered scenes, in simulation.
 
+Repository: https://github.com/malahilghauri-design/robo-pick
+Built by Malahil Ghauri: https://www.linkedin.com/in/malahilghauri-4b5812357
+
 A KUKA iiwa arm with an overhead RGB-D camera sorts 4 to 6 objects on a
 table into a left or a right bin, following a text instruction such as
 "pick the red cube and place it in the left bin". Each trial places the
@@ -18,17 +21,31 @@ hand-written or mocked. The full per-trial results are in
 
 ### Ablation: 50 randomised trials, seeds 0 to 49, same scenes for every condition
 
-| Condition | Success | Sort accuracy | Mean time | Median time |
-| --- | --- | --- | --- | --- |
-| (a) scripted RGB only, no recovery | 0.56 (28/50) | 0.93 | 2.86 s | 3.46 s |
-| (b) behaviour cloning RGB-D, no recovery | 0.14 (7/50) | 0.64 | 2.09 s | 1.71 s |
-| (c) behaviour cloning RGB-D, with recovery | 0.14 (7/50) | 0.64 | 4.76 s | 5.12 s |
-| (d) scripted RGB-D, no recovery (control) | 0.88 (44/50) | 0.92 | 3.42 s | 3.46 s |
-| (e) scripted RGB-D, with recovery (extra control) | 0.88 (44/50) | 0.92 | 3.49 s | 3.46 s |
+| Condition | Success | 95% CI | Sort accuracy | Mean time | Median time |
+| --- | --- | --- | --- | --- | --- |
+| (a) scripted RGB only, no recovery | 0.56 (28/50) | 0.42 to 0.69 | 0.93 | 2.86 s | 3.46 s |
+| (b) behaviour cloning RGB-D, no recovery | 0.14 (7/50) | 0.07 to 0.26 | 0.64 | 2.09 s | 1.71 s |
+| (c) behaviour cloning RGB-D, with recovery | 0.14 (7/50) | 0.07 to 0.26 | 0.64 | 4.76 s | 5.12 s |
+| (d) scripted RGB-D, no recovery (control) | 0.88 (44/50) | 0.76 to 0.94 | 0.92 | 3.42 s | 3.46 s |
+| (e) scripted RGB-D, with recovery (extra control) | 0.88 (44/50) | 0.76 to 0.94 | 0.92 | 3.49 s | 3.46 s |
 
 Times are simulated seconds at 240 Hz. Success means the correct object
 ended in the correct bin. Sort accuracy is correct placements divided by
-placements.
+placements. Success rate is the headline metric: sort accuracy counts
+only trials where an object was placed, so it is always higher than
+success rate and flatters weak policies (BC scores 0.64 sort accuracy
+while succeeding in only 0.14 of trials).
+
+The intervals are Wilson 95 percent intervals, computed by
+`python scripts/report_stats.py` from the per-trial records in
+`results/eval.json`; the full intervals are in `results/stats.json`.
+Every condition ran on the same 50 scenes, so the comparisons below are
+paired McNemar tests on the same seeds. RGB-D beats RGB only by 16
+trials (44 vs 28): 16 discordant pairs, all in favour of RGB-D,
+chi2 = 14.06, p = 0.0002 (exact p < 0.001). BC RGB-D against scripted
+RGB-D is 37 discordant pairs, all in favour of the scripted policy,
+chi2 = 35.03, p < 0.0001. Recovery changes nothing in the main test:
+conditions (c) and (e) match (b) and (d) trial for trial.
 
 ### Failure breakdown, main test (counts out of 50)
 
@@ -45,31 +62,112 @@ placements.
 The objects are capsule and cone, two shapes the scripted shape rules
 and the BC network never saw during development.
 
-| Condition | Success | Sort accuracy | Mean time |
-| --- | --- | --- | --- |
-| (a) scripted RGB | 0.50 (10/20) | 0.77 | 2.85 s |
-| (b) BC RGB-D | 0.10 (2/20) | 0.67 | 2.06 s |
-| (c) BC RGB-D + recovery | 0.10 (2/20) | 0.67 | 4.79 s |
-| (d) scripted RGB-D | 0.85 (17/20) | 0.85 | 3.46 s |
-| (e) scripted RGB-D + recovery | 0.85 (17/20) | 0.85 | 3.46 s |
+| Condition | Success | 95% CI | Sort accuracy | Mean time |
+| --- | --- | --- | --- | --- |
+| (a) scripted RGB | 0.50 (10/20) | 0.30 to 0.70 | 0.77 | 2.85 s |
+| (b) BC RGB-D | 0.10 (2/20) | 0.03 to 0.30 | 0.67 | 2.06 s |
+| (c) BC RGB-D + recovery | 0.10 (2/20) | 0.03 to 0.30 | 0.67 | 4.79 s |
+| (d) scripted RGB-D | 0.85 (17/20) | 0.64 to 0.95 | 0.85 | 3.46 s |
+| (e) scripted RGB-D + recovery | 0.85 (17/20) | 0.64 to 0.95 | 0.85 | 3.46 s |
+
+On unseen shapes RGB-D still beats RGB only (17 vs 10): 7 discordant
+pairs, all in favour of RGB-D, chi2 = 5.14, p = 0.023 (exact p = 0.016).
 
 Failure counts on the unseen shapes: (a) 3 wrong object, 7 grasp miss;
 (b) and (c) 1 wrong object, 16 grasp miss, 1 drop; (d) and (e) 3 wrong
 object, 0 grasp miss.
 
+### Depth cues, unbundled: one cue at a time, same 50 seeds
+
+Condition (d) adds three depth cues at once: object top height, object
+centre, and oriented grasp yaw. The run below switches each cue on
+alone (`python src/evaluate.py --conditions a,d,dh,dc,dy --out
+results/eval_depth_cues.json`), so each cue's effect is measured
+separately. The re-run reproduced conditions (a) and (d) exactly
+(28/50 and 44/50).
+
+| Condition | Main success | 95% CI | Gen success | 95% CI |
+| --- | --- | --- | --- | --- |
+| (a) RGB only | 0.56 (28/50) | 0.42 to 0.69 | 0.50 (10/20) | 0.30 to 0.70 |
+| (dh) height only | 0.90 (45/50) | 0.79 to 0.96 | 0.80 (16/20) | 0.58 to 0.92 |
+| (dc) centre only | 0.80 (40/50) | 0.67 to 0.89 | 0.75 (15/20) | 0.53 to 0.89 |
+| (dy) yaw only | 0.56 (28/50) | 0.42 to 0.69 | 0.50 (10/20) | 0.30 to 0.70 |
+| (d) full RGB-D | 0.88 (44/50) | 0.76 to 0.94 | 0.85 (17/20) | 0.64 to 0.95 |
+
+Height alone carries the gain. Height only (45/50) is not different
+from full RGB-D (44/50): 1 discordant pair, McNemar p = 1.0, and it
+beats RGB only by 17 trials (p = 0.0001). Centre only recovers most of
+the gain (40/50, p = 0.003 against RGB only) but is 4 trials short of
+full RGB-D (p = 0.13, not significant). Yaw only gives nothing: its
+outcomes are identical to RGB only on all 50 main trials and all 20
+generalisation trials (0 discordant pairs, p = 1.0), which fits the
+design, since most objects are not elongated enough for the PCA yaw to
+matter. On the 20 generalisation trials neither single cue reaches
+significance against RGB only (height p = 0.077, centre p = 0.074),
+because 20 trials are too few to separate them.
+
+### Sorting: the wrong bin, tested for real
+
+Wrong bin was 0 in all 350 trials of the main evaluation, because the
+bin is read directly from the instruction and passed unchanged to the
+controller, so the sort half of the task was never actually tested.
+The sort probe (`python scripts/sort_probe.py`,
+`results/eval_sort_probe.json`) runs the same 50 seeds twice with the
+scripted RGB-D policy: once with the instructed bin, and once with the
+bin swapped at the controller (left becomes right and right becomes
+left). The swap is fault injection, labelled as such: the object is
+physically carried to the wrong bin, so a wrong-bin placement genuinely
+occurs and the scorer must detect it.
+
+| Run | Success | Sort accuracy | Wrong bin |
+| --- | --- | --- | --- |
+| Control, bin as instructed | 0.88 (44/50) | 0.92 | 0 |
+| Swapped bin | 0.00 (0/50) | 0.00 | 44 |
+
+In the swapped run every trial where the grasp succeeded (44 of 50)
+was scored wrong_bin, and sort accuracy fell to 0.00. The other 6
+trials were unchanged (4 wrong object, 1 drop, 1 grasp miss), as
+expected, since the swap only affects where a grasped object is
+placed. The metric responds to bin errors, and the control run
+reproduced condition (d) exactly (44 success, 4 wrong object, 1 drop,
+1 grasp miss).
+
 ### Recovery
 
-Recovery recovered 0 trials in the whole evaluation. In condition (c),
-39 of 50 main trials and 16 of 20 generalisation trials needed a retry,
-and none of them succeeded after retrying, so the recovery rate is 0.0.
-In condition (e), only 1 of 50 main trials needed a retry, and it also
-failed. The retry adds a small random pose jitter of at most 12 mm and
-re-runs the same perception on the same scene, so it cannot fix a
-perception error: the BC network's grasp pixel error is about 117 mm
-(see below), and re-predicting the same pixel returns the same wrong
-answer. Recovery only helps when the first failure is a small pose
-error, and in this evaluation almost every failure was a perception
-error, not a pose error.
+Recovery recovered 0 trials in the whole main evaluation. In condition
+(c), 39 of 50 main trials and 16 of 20 generalisation trials needed a
+retry, and none of them succeeded after retrying, so the recovery rate
+is 0.0. In condition (e), only 1 of 50 main trials needed a retry, and
+it also failed. The retry adds a small random pose jitter of at most
+12 mm and re-runs the same perception on the same scene, so it cannot
+fix a perception error: the BC network's grasp pixel error is about
+117 mm (see below), and re-predicting the same pixel returns the same
+wrong answer.
+
+That 0.0 measures the retry design, not the idea of recovery, so the
+recovery probe (`python scripts/recovery_probe.py`,
+`results/eval_recovery_probe.json`) tests recovery where it can help:
+perception is correct, but the grasp pose is perturbed by a known
+small error just outside the 0.04 m grasp tolerance. Each offset runs
+on the same 50 seeds, once with no retry and once with up to 3
+attempts. The offset is applied in +x, which is a limitation of the
+probe.
+
+| Pose error | No retry, success | With retry, success | Recovered / retried | Recovery rate |
+| --- | --- | --- | --- | --- |
+| 42 mm | 0.06 (3/50) | 0.36 (18/50) | 15 / 47 | 0.32 |
+| 45 mm | 0.00 (0/50) | 0.20 (10/50) | 10 / 50 | 0.20 |
+| 50 mm | 0.00 (0/50) | 0.00 (0/50) | 0 / 50 | 0.00 |
+
+Recovery works when the error is a small pose error: at 42 mm it
+recovers 15 of 47 retried trials, and at 45 mm it recovers 10 of 50.
+At 50 mm it recovers none, because a 50 mm error needs a near-maximum
+jitter in exactly the right direction, and the remaining error from
+the perception centre and the arm motion is too large. The honest
+conclusion is now two-sided: retry with pose jitter cannot fix
+perception errors (recovery rate 0.0 in the main evaluation), but it
+does fix small pose errors, with the recovery rate falling as the
+error grows past the tolerance.
 
 ### The learned policy, honestly
 
@@ -88,16 +186,18 @@ cloning does not learn reliable instruction grounding in clutter.
 
 ### What the ablation shows
 
-Depth is the difference. The scripted RGB-only policy (a) succeeds in
-0.56 of trials, mostly failing with grasp misses (17 of 50), because it
-guesses the grasp height from the table plane and uses no orientation.
-Adding the depth channel (d) raises success to 0.88: the depth gives
-the real object top height and centre, and an oriented grasp yaw from
-the shape. On unseen shapes the scripted RGB-D policy still succeeds in
-0.85 of trials; its only failures there are wrong-object picks (3 of
-20), where the shape classifier mistakes a capsule or cone for a
-cylinder or cube. The scripted perception identified the correct object
-in 97 of 110 scenes (0.88) in a separate perception check over 20 seeds.
+Depth is the difference, and height is the cue that carries it. The
+scripted RGB-only policy (a) succeeds in 0.56 of trials, mostly failing
+with grasp misses (17 of 50), because it guesses the grasp height from
+the table plane and uses no orientation. Adding the depth channel (d)
+raises success to 0.88. Splitting the cues shows the gain comes almost
+entirely from the object top height: height alone reaches 0.90, centre
+alone 0.80, and yaw alone 0.56, the same as RGB only. On unseen shapes
+the scripted RGB-D policy still succeeds in 0.85 of trials; its only
+failures there are wrong-object picks (3 of 20), where the shape
+classifier mistakes a capsule or cone for a cylinder or cube. The scripted perception identified the correct object
+in 103 of 110 objects (0.94) in a separate perception check over 20 seeds
+(`python src/perception_check.py`).
 
 ![Success rate and sort accuracy](figures/success_vs_sort.png)
 
@@ -133,7 +233,10 @@ channel: a sphere curves away from a fitted plane, a cube has a flat
 filled top, a cylinder is in between, and elongated blobs get a PCA
 yaw. Condition (a) uses colour only, a fixed grasp height on the table
 plane, and yaw 0. Condition (d) uses depth for the object top height
-and centre, and the PCA yaw for an oriented grasp.
+and centre, and the PCA yaw for an oriented grasp. The three depth
+cues can be switched on one at a time with the `depth_cues` argument
+of `find_target` (`{"height"}`, `{"centre"}`, or `{"yaw"}`); see the
+depth-cue table in Results.
 
 ### Learned policy
 
@@ -170,9 +273,16 @@ pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 python -m pytest tests/ -q
 python src/collect_demos.py --n 500 --seed0 1000 --out data/demos.npz
-python src/train_bc.py --demos data/demos.npz --out models/bc_grasp.pt
-python src/evaluate.py --conditions a,b,c,d --out results/eval.json
+python src/collect_demos.py --n 1400 --seed0 2000 --out data/demos2.npz
+python src/merge_demos.py data/demos.npz data/demos2.npz --out data/demos_all.npz
+python src/train_bc.py --demos data/demos_all.npz --epochs 60 --out models/bc_grasp.pt
+python src/evaluate.py --conditions a,b,c,d,e --out results/eval.json
+python src/evaluate.py --conditions a,d,dh,dc,dy --out results/eval_depth_cues.json
+python scripts/report_stats.py --extra results/eval_depth_cues.json
+python scripts/sort_probe.py
+python scripts/recovery_probe.py --offsets 0.042 0.045 0.05
 python src/plot_results.py --eval results/eval.json --outdir figures
+python src/perception_check.py
 ```
 
 The demo needs a display: `python src/demo.py` runs one scripted trial
@@ -184,29 +294,36 @@ Docker: `docker build -t robopick .` then
 
 ## Limitations
 
-Results are SIMULATION ONLY. The sim-to-real gap is not measured, and
-no claim is made about real-robot performance. Grasping is a
-proximity-triggered constraint, not contact-based fingers, so grasp
-physics (friction, finger closure, slip) is not modelled. The BC policy
-imitates the scripted expert, so it cannot exceed the expert, and it
-was trained on 1,687 demos only. The camera is fixed and overhead.
-Object shapes are simple primitives; real clutter is harder. The
-recovery mechanism as implemented cannot fix perception errors.
+1. Results are SIMULATION ONLY. The sim-to-real gap is not measured, and
+   no claim is made about real-robot performance.
+2. Grasping is a proximity-triggered constraint, not contact-based fingers,
+   so grasp physics (friction, finger closure, slip) is not modelled.
+3. The BC policy imitates the scripted expert, so it cannot exceed the
+   expert, and it was trained on 1,687 demos only.
+4. The camera is fixed and overhead.
+5. Object shapes are simple primitives; real clutter is harder.
+6. The recovery mechanism as implemented cannot fix perception errors.
+   It does fix small pose errors; see the recovery probe in Results.
+7. In the main evaluation the wrong-bin count is 0 by construction,
+   because the bin is read directly from the instruction. The sort
+   probe in Results measures sorting with a genuinely wrong bin.
+8. The recovery probe applies its pose error in +x only; recovery may
+   differ for other directions.
 
 ## References
 
-- Coumans, E. and Bai, Y. PyBullet, a Python module for physics
-  simulation for games, robotics and machine learning.
-  http://pybullet.org
-- PyBullet documentation: https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA
-- KUKA iiwa URDF, included with PyBullet (`kuka_iiwa/model.urdf`).
-- Levine, S., Finn, C., Darrell, T. and Abbeel, P. End-to-end training
-  of deep visuomotor policies. Journal of Machine Learning Research 17,
-  2016. (Spatial softmax for vision-based control.)
-- Florence, P., Manuelli, L. and Tedrake, R. Self-supervised
-  correspondence in visuomotor policy learning. IEEE Robotics and
-  Automation Letters, 2020. (Dense visual features for manipulation.)
-- PyBullet quickstart guide: https://pybullet.org/wordpress/index.php/forum/
+1. Coumans, E. and Bai, Y. PyBullet, a Python module for physics
+   simulation for games, robotics and machine learning.
+   http://pybullet.org
+2. PyBullet documentation: https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA
+3. KUKA iiwa URDF, included with PyBullet (`kuka_iiwa/model.urdf`).
+4. Levine, S., Finn, C., Darrell, T. and Abbeel, P. End-to-end training
+   of deep visuomotor policies. Journal of Machine Learning Research 17,
+   2016. (Spatial softmax for vision-based control.)
+5. Florence, P., Manuelli, L. and Tedrake, R. Self-supervised
+   correspondence in visuomotor policy learning. IEEE Robotics and
+   Automation Letters, 2020. (Dense visual features for manipulation.)
+6. PyBullet quickstart guide: https://pybullet.org/wordpress/index.php/forum/
 
 ## License
 
