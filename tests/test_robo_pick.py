@@ -7,10 +7,13 @@ import numpy as np
 import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 
 from bc_model import GraspNet, instruction_vector, preprocess
+from controller import run_trial, score_trial
 from env import PickSortEnv, TABLE_TOP_Z
 from perception import classify_shape, colour_blobs, find_target
+from report_stats import mcnemar, wilson
 
 
 @pytest.fixture(scope="module")
@@ -159,3 +162,110 @@ def test_preprocess_shapes(env):
     t = preprocess(rgb, depth)
     assert t.shape == (4, 64, 64)
     assert t[3].min() >= 0.0
+
+
+def test_wilson_interval_known_values():
+    # 44/50: the interval reported for condition (d) in the README
+    lo, hi = wilson(44, 50)
+    assert 0.75 < lo < 0.77
+    assert 0.93 < hi < 0.95
+    assert lo < 0.88 < hi
+    # 0/50: lower bound is 0, upper bound is small
+    lo, hi = wilson(0, 50)
+    assert lo == 0.0
+    assert hi < 0.08
+    # 25/50: the interval contains 0.5 and is about 0.14 wide each side
+    lo, hi = wilson(25, 50)
+    assert lo < 0.5 < hi
+    assert 0.35 < lo < 0.38 and 0.62 < hi < 0.65
+
+
+def test_mcnemar_known_values():
+    # 50 paired trials: 28 both succeed, 16 only d succeeds, 6 both fail.
+    # That is the a vs d main-test pattern: a-only 0, d-only 16.
+    a = [True] * 28 + [False] * 16 + [False] * 6
+    d = [True] * 28 + [True] * 16 + [False] * 6
+    r = mcnemar(a, d)
+    assert r["a_only"] == 0 and r["b_only"] == 16
+    assert r["n_discordant"] == 16
+    assert r["chi2_p"] < 0.001
+    assert r["exact_p"] < 0.001
+    # no discordant pairs: no evidence either way
+    r = mcnemar([True, False], [True, False])
+    assert r["n_discordant"] == 0 and r["chi2_p"] == 1.0
+
+
+def test_depth_cues_unbundled(env):
+    # each single cue changes only its own part of the grasp pose
+    env.reset(0)
+    rgb, depth, seg = env.render()
+    kw = dict(unproject=env.unproject, instruction=env.target,
+              seg=seg, robot_id=env.robot)
+    full = find_target(rgb, depth, use_depth=True, **kw)
+    rgb_only = find_target(rgb, depth, use_depth=False, **kw)
+    height = find_target(rgb, depth, use_depth=False,
+                         depth_cues={"height"}, **kw)
+    centre = find_target(rgb, depth, use_depth=False,
+                         depth_cues={"centre"}, **kw)
+    yaw = find_target(rgb, depth, use_depth=False,
+                      depth_cues={"yaw"}, **kw)
+    assert full is not None and rgb_only is not None
+    # height only: grasp z is the object top, as in full depth
+    assert abs(height["z"] - full["z"]) < 1e-6
+    assert height["z"] > TABLE_TOP_Z + 0.03
+    # centre only: grasp x, y are the depth centre, as in full depth
+    assert abs(centre["x"] - full["x"]) < 1e-6
+    assert abs(centre["y"] - full["y"]) < 1e-6
+    # yaw only: grasp z stays on the table plane, as in RGB only
+    assert abs(yaw["z"] - rgb_only["z"]) < 1e-6
+    # RGB only: fixed height, yaw 0, and no depth cue at all
+    assert rgb_only["z"] == TABLE_TOP_Z + 0.03
+    assert rgb_only["yaw"] == 0.0
+
+
+def test_swapped_bin_is_wrong_bin(env):
+    env.reset(0)
+    rgb, depth, seg = env.render()
+    found = find_target(rgb, depth, env.unproject, env.target,
+                        use_depth=True, seg=seg, robot_id=env.robot)
+    assert found is not None
+    grasp = {"x": found["x"], "y": found["y"], "z": found["z"],
+             "cz": found["cz"], "yaw": found["yaw"]}
+    target = dict(env.target)
+    target["body_id"] = [o["id"] for o in env.objects
+                         if o["color"] == env.target["color"]
+                         and o["shape"] == env.target["shape"]][0]
+    result = run_trial(env, grasp, env.target["bin"],
+                       max_attempts=1, jitter_seed=0)
+    assert score_trial(env, result, target) == "success"
+    # same scene, same grasp, only the bin is swapped
+    env.reset(0)
+    other = "right" if env.target["bin"] == "left" else "left"
+    result = run_trial(env, grasp, other, max_attempts=1, jitter_seed=0)
+    assert score_trial(env, result, target) == "wrong_bin"
+
+
+def test_recovery_recovers_small_pose_error(env):
+    # perception is correct, but the grasp pose is 42 mm off in x, just
+    # outside the 0.04 m grasp tolerance. With no retry every trial
+    # misses; with up to 3 attempts the 12 mm jitter recovers some.
+    # Seeds 3, 5 and 7 recover in the probe run, so at least 2 of the
+    # first 10 seeds must recover here.
+    recovered = 0
+    for seed in range(10):
+        env.reset(seed)
+        rgb, depth, seg = env.render()
+        found = find_target(rgb, depth, env.unproject, env.target,
+                            use_depth=True, seg=seg, robot_id=env.robot)
+        assert found is not None
+        grasp = {"x": found["x"] + 0.042, "y": found["y"],
+                 "z": found["z"], "cz": found["cz"], "yaw": found["yaw"]}
+        target = dict(env.target)
+        target["body_id"] = [o["id"] for o in env.objects
+                             if o["color"] == env.target["color"]
+                             and o["shape"] == env.target["shape"]][0]
+        result = run_trial(env, grasp, env.target["bin"],
+                           max_attempts=3, jitter_seed=seed)
+        if result["attempts"] > 1 and score_trial(env, result, target) == "success":
+            recovered += 1
+    assert recovered >= 2
