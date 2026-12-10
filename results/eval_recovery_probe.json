@@ -1,0 +1,3119 @@
+{
+  "offset_0.042": {
+    "offset_m": 0.042,
+    "control": [
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 0,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 1,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 2,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 3,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 4,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 5,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 6,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 7,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 8,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 9,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 10,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 11,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 12,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 13,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 14,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 15,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 16,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 17,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 18,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 19,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 20,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 21,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 22,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 23,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 24,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 25,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 26,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 27,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 28,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 29,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 30,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 31,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 32,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 33,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 34,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 35,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 36,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 37,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 38,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 39,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 40,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 41,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 42,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 43,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 44,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "seed": 45,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 46,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 47,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 48,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 49,
+        "not_found": false
+      }
+    ],
+    "recovery": [
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 0,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 1,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 2,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 3,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 4,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 5,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 6,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 7,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 8,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 9,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 10,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 11,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 12,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 13,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 14,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 15,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 16,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 17,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 15,
+        "seed": 18,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 19,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 20,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 21,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 22,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 23,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 24,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 25,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 26,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 27,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 28,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 29,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 30,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 31,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 32,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 33,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 34,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 35,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 36,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 37,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 38,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 39,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 40,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 41,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 42,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 43,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 44,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": 16,
+        "outcome": "success",
+        "time_s": 3.4583333333333335,
+        "recovered": false,
+        "fallback": false,
+        "held_at_release": 16,
+        "seed": 45,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 46,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 47,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 48,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 49,
+        "not_found": false
+      }
+    ],
+    "control_summary": {
+      "n": 50,
+      "success_rate": 0.06,
+      "counts": {
+        "grasp_miss": 47,
+        "success": 3
+      },
+      "trials_with_retry": 0,
+      "recovered_trials": 0,
+      "recovery_rate": null
+    },
+    "recovery_summary": {
+      "n": 50,
+      "success_rate": 0.36,
+      "counts": {
+        "grasp_miss": 32,
+        "success": 18
+      },
+      "trials_with_retry": 47,
+      "recovered_trials": 15,
+      "recovery_rate": 0.3191489361702128
+    }
+  },
+  "offset_0.045": {
+    "offset_m": 0.045,
+    "control": [
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 0,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 1,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 2,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 3,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 4,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 5,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 6,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 7,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 8,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 9,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 10,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 11,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 12,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 13,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 14,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 15,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 16,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 17,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 18,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 19,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 20,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 21,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 22,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 23,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 24,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 25,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 26,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 27,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 28,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 29,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 30,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 31,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 32,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 33,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 34,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 35,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 36,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 37,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 38,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 39,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 40,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 41,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 42,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 43,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 44,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 45,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 46,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 47,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 48,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 49,
+        "not_found": false
+      }
+    ],
+    "recovery": [
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 0,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 1,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 2,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 3,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 4,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 5,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 6,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 7,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 8,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 9,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 10,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 11,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 12,
+        "outcome": "drop",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 12,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 13,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 14,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 15,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 16,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 17,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 15,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 15,
+        "seed": 18,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 19,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 20,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 6.875,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 21,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 22,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 23,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 24,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 25,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 26,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 27,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 28,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 14,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 14,
+        "seed": 29,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 30,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 31,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 32,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 33,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 13,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 13,
+        "seed": 34,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 35,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 36,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 37,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 38,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 39,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 40,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 41,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 42,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 43,
+        "not_found": false
+      },
+      {
+        "attempts": 2,
+        "grasped_id": 12,
+        "outcome": "success",
+        "time_s": 5.166666666666667,
+        "recovered": true,
+        "fallback": false,
+        "held_at_release": 12,
+        "seed": 44,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 45,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 46,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 47,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 48,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 49,
+        "not_found": false
+      }
+    ],
+    "control_summary": {
+      "n": 50,
+      "success_rate": 0.0,
+      "counts": {
+        "grasp_miss": 50
+      },
+      "trials_with_retry": 0,
+      "recovered_trials": 0,
+      "recovery_rate": null
+    },
+    "recovery_summary": {
+      "n": 50,
+      "success_rate": 0.2,
+      "counts": {
+        "grasp_miss": 39,
+        "success": 10,
+        "drop": 1
+      },
+      "trials_with_retry": 50,
+      "recovered_trials": 10,
+      "recovery_rate": 0.2
+    }
+  },
+  "offset_0.050": {
+    "offset_m": 0.05,
+    "control": [
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 0,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 1,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 2,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 3,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 4,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 5,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 6,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 7,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 8,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 9,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 10,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 11,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 12,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 13,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 14,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 15,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 16,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 17,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 18,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 19,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 20,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 21,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 22,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 23,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 24,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 25,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 26,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 27,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 28,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 29,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 30,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 31,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 32,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 33,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 34,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 35,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 36,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 37,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 38,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 39,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 40,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 41,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 42,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 43,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 44,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 45,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 46,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 47,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 48,
+        "not_found": false
+      },
+      {
+        "attempts": 1,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 1.7083333333333333,
+        "recovered": false,
+        "fallback": false,
+        "seed": 49,
+        "not_found": false
+      }
+    ],
+    "recovery": [
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 0,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 1,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 2,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 3,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 4,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 5,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 6,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 7,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 8,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 9,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 10,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 11,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 12,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 13,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 14,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 15,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 16,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 17,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 18,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 19,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 20,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 21,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 22,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 23,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 24,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 25,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 26,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 27,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 28,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 29,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 30,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 31,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 32,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 33,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 34,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 35,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 36,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 37,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 38,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 39,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 40,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 41,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 42,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 43,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 44,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 45,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 46,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 47,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 48,
+        "not_found": false
+      },
+      {
+        "attempts": 3,
+        "grasped_id": null,
+        "outcome": "grasp_miss",
+        "time_s": 5.125,
+        "recovered": false,
+        "fallback": false,
+        "seed": 49,
+        "not_found": false
+      }
+    ],
+    "control_summary": {
+      "n": 50,
+      "success_rate": 0.0,
+      "counts": {
+        "grasp_miss": 50
+      },
+      "trials_with_retry": 0,
+      "recovered_trials": 0,
+      "recovery_rate": null
+    },
+    "recovery_summary": {
+      "n": 50,
+      "success_rate": 0.0,
+      "counts": {
+        "grasp_miss": 50
+      },
+      "trials_with_retry": 50,
+      "recovered_trials": 0,
+      "recovery_rate": 0.0
+    }
+  }
+}
