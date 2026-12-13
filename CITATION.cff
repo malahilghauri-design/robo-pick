@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RoboPick: Language-Conditioned Pick-and-Sort in Simulation"
+type: software
+authors:
+  - family-names: "Ghauri"
+    given-names: "Malahil"
+    affiliation: "The Islamia University of Bahawalpur"
+version: "1.0.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/malahilghauri-design/robo-pick"
+license: MIT
+abstract: "Paired simulation comparison of scripted RGB, scripted RGB-D, behaviour cloning and recovery conditions for language conditioned pick-and-sort, with depth cue ablation, Wilson intervals, Holm corrected McNemar tests, failure analysis and recorded cost."
+keywords:
+  - robotics
+  - behaviour cloning
+  - RGB-D perception
+  - ablation
+  - simulation

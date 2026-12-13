@@ -13,6 +13,74 @@ least one same-colour different-shape distractor and one same-shape
 different-colour distractor, so colour alone or shape alone cannot
 identify the target.
 
+Author: Malahil Ghauri, BS Artificial Intelligence, The Islamia
+University of Bahawalpur. Status: measured simulation study. All
+numbers are simulation only, with no real robot claim.
+
+## Headline result
+
+Best measured headline first, in simulation only: the scripted
+RGB-D policy P2 succeeded in 0.88 of trials (44 of 50), against B0
+scripted RGB at 0.56 (28 of 50) on the same 50 paired scenes: 16
+discordant pairs, all for RGB-D, chi2 14.06, chi2 p 0.0002, exact
+p 0.000031, Holm p 0.00055 across all 28 condition pairs. The
+negative result stays up top: behaviour cloning failed and recovery
+recovered nothing in the main evaluation. B1 behaviour cloning
+succeeded in 0.14 of trials (7 of 50), P1 behaviour cloning with
+recovery also 0.14 (7 of 50), and recovery recovered 0 trials.
+
+Question: which perception and policy condition sorts the instructed
+object reliably in clutter, which depth cue carries the gain, what
+does recovery actually fix, and what does each condition cost in
+simulated and wall time?
+
+## Conditions
+
+| Label | Original letter | Condition |
+| --- | --- | --- |
+| B0 | a | Scripted RGB only, no recovery |
+| B1 | b | Behaviour cloning RGB-D, no recovery |
+| P1 | c | Behaviour cloning RGB-D, with recovery |
+| P2 | d | Scripted RGB-D, no recovery |
+| P3 | e | Scripted RGB-D, with recovery |
+| P2a | dh | Scripted RGB plus depth height cue only |
+| P2b | dc | Scripted RGB plus depth centre cue only |
+| P2c | dy | Scripted RGB plus depth yaw cue only |
+
+| Condition | Main success, 50 paired seeds | Wilson 95 percent CI | Generalisation success, 20 paired seeds | Mean simulated time, main | Mean wall time, main run file |
+| --- | --- | --- | --- | --- | --- |
+| B0 scripted RGB | 0.56 (28/50) | 0.42 to 0.69 | 0.50 (10/20) | 2.86 s | 0.120 s |
+| B1 behaviour cloning | 0.14 (7/50) | 0.07 to 0.26 | 0.10 (2/20) | 2.09 s | 0.102 s |
+| P1 BC with recovery | 0.14 (7/50) | 0.07 to 0.26 | 0.10 (2/20) | 4.76 s | 0.241 s |
+| P2 scripted RGB-D | 0.88 (44/50) | 0.76 to 0.94 | 0.85 (17/20) | 3.42 s | 0.141 s |
+| P3 RGB-D with recovery | 0.88 (44/50) | 0.76 to 0.94 | 0.85 (17/20) | 3.49 s | 0.145 s |
+| P2a height only | 0.90 (45/50) | 0.79 to 0.96 | 0.80 (16/20) | 3.42 s | separate run file |
+| P2b centre only | 0.80 (40/50) | 0.67 to 0.89 | 0.75 (15/20) | 3.35 s | separate run file |
+| P2c yaw only | 0.56 (28/50) | 0.42 to 0.69 | 0.50 (10/20) | 2.86 s | separate run file |
+
+Height alone carries the depth gain. P2a height only at 45 of 50 is
+not different from P2 full RGB-D at 44 of 50 (1 discordant pair,
+exact p 1.0, Holm p 1.0), and yaw alone matches RGB only trial for
+trial. On the 20 generalisation trials, RGB-D against RGB has exact
+p 0.016 and Holm p 0.25 across 28 pairs, so that small split result
+does not survive family correction and is reported as such.
+
+![Condition comparison](figures/condition_comparison.png)
+
+Failure analysis: B0 main failures were 17 grasp miss, 3 drop and 2
+wrong object. P2 main failures were 4 wrong object, 1 grasp miss and
+1 drop. By instructed shape on the generalisation split, P2 scored
+capsule 4 of 4 and cone 0 of 3, so cone is the measured unseen shape
+failure at that small count. Recovery fixed small pose errors in the
+probe (42 mm offset: 3 of 50 without retry to 18 of 50 with retry)
+and fixed nothing at 50 mm (0 of 50 both ways).
+
+Evidence map: `docs/CLAIMS_LEDGER.md` lists every claim with its
+evidence file. `REPRODUCIBILITY.md` gives exact scope, entry points,
+statistics protocol and licences. `CITATION.cff` gives citation
+metadata. Headline tables rebuild from `results/headline.csv` and
+`results/headline_stats.json` through `scripts/run_stats.py`.
+
 ## Results
 
 All numbers below are measured from real simulation runs. Nothing is
@@ -279,6 +347,7 @@ python src/train_bc.py --demos data/demos_all.npz --epochs 60 --out models/bc_gr
 python src/evaluate.py --conditions a,b,c,d,e --out results/eval.json
 python src/evaluate.py --conditions a,d,dh,dc,dy --out results/eval_depth_cues.json
 python scripts/report_stats.py --extra results/eval_depth_cues.json
+python scripts/run_stats.py
 python scripts/sort_probe.py
 python scripts/recovery_probe.py --offsets 0.042 0.045 0.05
 python src/plot_results.py --eval results/eval.json --outdir figures
@@ -324,6 +393,10 @@ Docker: `docker build -t robopick .` then
    correspondence in visuomotor policy learning. IEEE Robotics and
    Automation Letters, 2020. (Dense visual features for manipulation.)
 6. PyBullet quickstart guide: https://pybullet.org/wordpress/index.php/forum/
+
+## Citation
+
+Cite this project with `CITATION.cff`.
 
 ## License
 
