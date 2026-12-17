@@ -152,3 +152,6 @@ is a perception error the retry cannot fix. The recovery probe in
    expert's perception accuracy, and it was trained on 1,687 demos only.
 4. The camera is fixed and overhead; there is no active viewpoint change.
 5. Object shapes are simple primitives; real clutter is harder.
+
+## Documentation pass 17 Dec 2026
+RGB-D 0.88 vs RGB 0.56, Holm p=0.00055, simulation labelled.
