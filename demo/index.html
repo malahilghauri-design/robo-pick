@@ -1,49 +1,104 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="RoboPick — interactive demo by Malahil Ghauri">
 <title>RoboPick by Malahil Ghauri</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Verdana,sans-serif;background:#eef4f8;color:#102a3a;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(#0284c722 1px,transparent 1px),linear-gradient(90deg,#0284c722 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.glow{position:fixed;width:46vw;height:46vw;border-radius:50%;filter:blur(100px);opacity:.32;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
-.g1{background:#0284c7;right:-14vw;top:-16vw}.g2{background:#f97316;left:-18vw;bottom:-22vw;animation-delay:-6s}
-@keyframes drift{to{transform:translate(-5vw,5vh) scale(1.14)}}
-main{position:relative;max-width:1160px;margin:auto;padding:30px 22px 72px}
-.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#5d7d90;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;padding:52px 0 30px}
-h1{font-size:clamp(44px,7vw,82px);line-height:.96;margin:0 0 16px}h1 em{font-style:normal;color:#0284c7}
-.tag{font-size:clamp(19px,2.6vw,27px);line-height:1.45;color:#5d7d90;margin:0}
-.scene{background:#ffffff;border:2px solid #0284c755;border-radius:14px;padding:20px;box-shadow:0 28px 70px #0284c730;animation:float 6s ease-in-out infinite}
-.scene svg{width:100%;height:auto;display:block}.scene p{text-align:center;font-weight:700;color:#0284c7;margin:8px 0 2px;font-size:18px}
-@keyframes float{50%{transform:translateY(-8px)}}
-.dash{stroke-dasharray:14 10;animation:dash 2.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
-.pulse{transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
-.spin{transform-origin:160px 155px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.tilt{transform-origin:160px 120px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{50%{transform:rotate(3deg)}}
-.rise{transform-origin:bottom;animation:rise 2.8s ease-in-out infinite}@keyframes rise{50%{transform:scaleY(.82)}}
-.scan{animation:scan 3.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(165px)}}
-.q{padding:24px;border-left:7px solid #f97316;background:#ffffff;border-radius:14px;font-size:19px;line-height:1.65}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:26px 0}
-.card{padding:22px;background:#ffffff;border:1px solid #0284c744;border-top:7px solid var(--c);border-radius:14px;transition:.3s}
-.card:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 22px 48px #0284c733}
-.card span{color:#5d7d90;text-transform:uppercase;letter-spacing:.1em;font-size:12px}.card strong{display:block;font-size:34px;margin:10px 0 6px;color:var(--c)}.card small{color:#5d7d90;font-size:15px}
-h2{font-size:34px;margin:42px 0 18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.step{padding:22px;border-radius:14px;background:linear-gradient(150deg,var(--c),#f97316);color:#fff;min-height:145px;transition:.3s}
-.step:hover{transform:translateY(-6px) scale(1.02)}.step b{font-size:42px;opacity:.55}.step h3{font-size:22px;margin:10px 0 0}
-table{width:100%;border-collapse:collapse;background:#ffffff;border-radius:14px;overflow:hidden}
-th,td{padding:16px;text-align:left;border-bottom:1px solid #0284c733}th{background:#0284c7;color:#fff}tr:hover td{background:#f9731618}
-.limit{margin-top:34px;padding:22px;border:2px dashed #16a34a;background:#ffffff;border-radius:14px;line-height:1.65}
-footer{margin-top:42px;color:#5d7d90;line-height:1.7}footer a{color:#0284c7;font-weight:700}
-.reveal{opacity:0;transform:translateY(24px);transition:.75s}.reveal.on{opacity:1;transform:none}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><div class="glow g1"></div><div class="glow g2"></div><main>
-<div class="top"><span>Malahil Ghauri</span><span>BS Artificial Intelligence student</span><span>Measured results, honest limits</span></div>
-<section class="hero"><div><h1>RoboPick</h1><p class="tag">Depth helps a robot pick the right object.</p></div>
-<div class="scene"><svg viewBox="0 0 320 310" role="img" aria-label="robot illustration"><rect x="35" y="245" width="250" height="18" rx="9" fill="#f97316"/><path class="tilt" d="M80 245 L130 130 L215 105" stroke="#0284c7" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="130" r="20" fill="#16a34a"/><path d="M215 105 L245 150 M215 105 L190 155" stroke="#0284c7" stroke-width="12" stroke-linecap="round"/><rect x="205" y="180" width="58" height="58" rx="8" fill="#16a34a" opacity=".85"/></svg><p>Depth tells the hand where to go</p></div></section>
-<section class="q reveal"><b>Research question.</b> Does adding depth to RGB improve pick success enough to justify the extra sensor?</section>
-<section class="grid reveal"><article class="card" style="--c:#0284c7"><span>RGB plus depth</span><strong>0.88</strong><small>pick success</small></article><article class="card" style="--c:#f97316"><span>RGB only</span><strong>0.56</strong><small>same tasks</small></article><article class="card" style="--c:#16a34a"><span>Holm p</span><strong>0.00055</strong><small>corrected</small></article><article class="card" style="--c:#0284c7"><span>Setting</span><strong>Simulation</strong><small>labelled</small></article></section>
-<h2 class="reveal">How it works</h2><section class="steps reveal"><article class="step" style="--c:#0284c7"><b>01</b><h3>See the scene</h3></article><article class="step" style="--c:#f97316"><b>02</b><h3>Estimate depth</h3></article><article class="step" style="--c:#16a34a"><b>03</b><h3>Plan the grasp</h3></article><article class="step" style="--c:#0284c7"><b>04</b><h3>Pick and verify</h3></article></section>
-<h2 class="reveal">Measured comparison</h2><section class="reveal"><table><tr><th>Method or set</th><th>Result</th><th>Reading</th></tr><tr><td>RGB plus depth</td><td><b>0.88</b></td><td>Simulation</td></tr><tr><td>RGB only</td><td><b>0.56</b></td><td>Simulation</td></tr><tr><td>Difference</td><td><b>Plus 0.32</b></td><td>p equals 0.00055 after correction</td></tr></table></section>
-<section class="limit reveal"><b>Honest limits.</b> Simulation only, labelled everywhere. Real gripper physics will lower both numbers.</section>
-<footer>Built and measured by Malahil Ghauri, BS AI student at The Islamia University of Bahawalpur. Code, docs, claims ledger and reproduction notes live in the repository.<br>
-<a href="https://github.com/malahilghauri-design/robo-pick">github.com/malahilghauri-design/robo-pick</a></footer></main>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
-</body></html>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;line-height:1.6}
+.skip{position:absolute;left:-999px;top:0;padding:10px 16px;z-index:99;font-weight:700}
+.skip:focus{left:12px;top:12px}
+nav{position:sticky;top:0;z-index:50;display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:12px 22px;backdrop-filter:blur(10px)}
+nav .brand{font-weight:800;margin-right:auto}nav a{text-decoration:none;font-weight:600;font-size:15px}
+main{max-width:1120px;margin:auto;padding:0 22px 72px}section{padding:34px 0 8px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:52px 0 26px}
+h1{font-size:clamp(40px,6.5vw,72px);line-height:1.02;margin:0 0 16px;letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,38px);margin:0 0 12px;letter-spacing:-.01em}h3{margin:0 0 8px}
+.tag{font-size:clamp(18px,2.4vw,23px);margin:0}
+.scene{padding:20px}.scene svg{width:100%;height:auto;display:block}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+button{font:inherit;font-weight:700;padding:10px 18px;border-radius:999px;cursor:pointer;border:2px solid transparent;transition:transform .15s,background .15s,color .15s}
+button:hover{transform:translateY(-2px)}button[aria-pressed="true"]{outline:3px solid currentColor;outline-offset:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+.panel{padding:24px;margin:14px 0}.big{font-size:clamp(34px,5vw,54px);font-weight:800;line-height:1.05}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:12px;align-items:center;margin:10px 0;font-size:15px}
+.bar{height:20px;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px;transition:width .6s ease}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+caption{text-align:left;font-weight:700;padding:8px 0}th,td{padding:10px 12px;text-align:left;vertical-align:top}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{padding:20px}.muted{opacity:.78}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer{padding:30px 22px;text-align:center;font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:30px}.bar-row{grid-template-columns:110px 1fr 74px;font-size:13px}table{font-size:13px}th,td{padding:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#e9eff4;color:#122a3a;background-image:linear-gradient(#0284c71c 1px,transparent 1px),linear-gradient(90deg,#0284c71c 1px,transparent 1px);background-size:44px 44px}
+nav{background:#122a3af2;color:#e9eff4}nav a{color:#7dd3fc}.skip{background:#f97316;color:#122a3a}
+h1 em{font-style:normal;color:#0284c7}.tag{color:#3d5a6e}
+.scene{background:#fff;border:2px solid #0284c7;border-radius:4px;box-shadow:10px 10px 0 #0284c733}
+.panel,.card{background:#fff;border:1.5px solid #b9d2e0;border-radius:4px}
+button{background:#fff;color:#075985;border-color:#0284c7}button[aria-pressed="true"]{background:#0284c7;color:#fff}
+.bar{background:#dbe7ef}.bar i{background:linear-gradient(90deg,#0284c7,#38bdf8)}
+th{background:#122a3a;color:#e9eff4}th,td{border-bottom:1px solid #d3e0e9}
+.arm{transform-origin:150px 60px;animation:swing 4.5s ease-in-out infinite}@keyframes swing{50%{transform:rotate(13deg)}}
+.grip{animation:grip 4.5s ease-in-out infinite}@keyframes grip{50%{transform:translateY(16px)}}
+.scanline{animation:scan 3.6s ease-in-out infinite}@keyframes scan{50%{transform:translateY(120px);opacity:.25}}
+</style></head>
+<body><a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Demo sections"><span class="brand">RoboPick</span><a href="#explore">Explore</a><a href="#table">Table</a><a href="#limits">Limits</a></nav>
+<main id="main">
+<div class="hero"><div><h1>Depth is what makes the grasp <em>land</em></h1>
+<p class="tag">Language-conditioned pick-and-sort in cluttered scenes, in simulation. Adding depth to scripted perception lifts success from 0.56 to 0.88 — and one depth cue, object height, carries nearly all of that gain.</p></div>
+<div class="scene"><svg viewBox="0 0 320 280" role="img" aria-label="Animated robot arm over coloured shapes on a table, with a depth scan line">
+<rect x="20" y="200" width="280" height="14" fill="#122a3a"/>
+<rect x="52" y="168" width="34" height="32" fill="#dc2626"/><circle cx="132" cy="184" r="17" fill="#16a34a"/>
+<rect x="196" y="172" width="30" height="28" fill="#eab308"/><path d="M258 200 L276 164 L294 200 Z" fill="#7c3aed"/>
+<rect x="36" y="214" width="58" height="40" fill="none" stroke="#0284c7" stroke-width="4"/>
+<rect x="226" y="214" width="58" height="40" fill="none" stroke="#f97316" stroke-width="4"/>
+<text x="65" y="272" text-anchor="middle" font-size="13" fill="#075985" font-weight="bold">left bin</text>
+<text x="255" y="272" text-anchor="middle" font-size="13" fill="#c2410c" font-weight="bold">right bin</text>
+<rect class="scanline" x="30" y="52" width="260" height="4" fill="#38bdf8" opacity=".7"/>
+<g class="arm"><rect x="138" y="26" width="24" height="22" rx="4" fill="#122a3a"/>
+<path d="M150 48 L196 104" stroke="#0284c7" stroke-width="13" stroke-linecap="round"/>
+<circle cx="150" cy="48" r="11" fill="#f97316"/><circle cx="196" cy="104" r="10" fill="#f97316"/>
+<g class="grip"><path d="M196 104 L196 138" stroke="#122a3a" stroke-width="8" stroke-linecap="round"/>
+<path d="M182 138 L196 152 L210 138" fill="none" stroke="#122a3a" stroke-width="7" stroke-linecap="round"/></g></g>
+<text x="160" y="18" text-anchor="middle" font-size="13" fill="#3d5a6e">simulation only — no real robot</text></svg></div></div>
+<section id="explore"><h2>Explore the measured conditions</h2>
+<p>Every number below comes from <code>results/headline.csv</code>. Main split: 50 paired seeds. Generalisation split: 20 seeds with unseen capsule and cone shapes.</p>
+<div class="btns" role="group" aria-label="Choose split">
+<button data-split="main" aria-pressed="true">Main split, n = 50</button>
+<button data-split="gen" aria-pressed="false">Generalisation, n = 20</button></div>
+<div class="panel" aria-live="polite"><div id="bars"></div><p id="split-note" class="muted"></p></div></section>
+<section id="table"><h2>Comparison table</h2>
+<table><caption>Success rate by condition and split, simulation only</caption>
+<thead><tr><th scope="col">Condition</th><th scope="col">Main (n = 50)</th><th scope="col">Generalisation (n = 20)</th><th scope="col">Reading</th></tr></thead><tbody>
+<tr><td>B0 scripted RGB only</td><td>0.56 (28/50)</td><td>0.50 (10/20)</td><td>Baseline. 17 of its 22 main failures are grasp misses.</td></tr>
+<tr><td>P2 scripted RGB-D</td><td>0.88 (44/50)</td><td>0.85 (17/20)</td><td>16 discordant pairs vs B0, all for RGB-D, exact p = 0.000031.</td></tr>
+<tr><td>P3 scripted RGB-D with recovery</td><td>0.88 (44/50)</td><td>0.85 (17/20)</td><td>Recovery adds nothing at this operating point; 0 trials recovered.</td></tr>
+<tr><td>B1 behaviour cloning RGB-D</td><td>0.14 (7/50)</td><td>0.10 (2/20)</td><td>Learned policy fails honestly: grasp error about 0.117 m vs 0.04 m tolerance.</td></tr>
+<tr><td>P1 behaviour cloning with recovery</td><td>0.14 (7/50)</td><td>0.10 (2/20)</td><td>Retry cannot fix a systematically misplaced grasp.</td></tr>
+<tr><td>P2a depth height cue only</td><td>0.90 (45/50)</td><td>0.80 (16/20)</td><td>Height alone matches full RGB-D (1 discordant pair, exact p = 1.0).</td></tr>
+<tr><td>P2b depth centre cue only</td><td>0.80 (40/50)</td><td>0.75 (15/20)</td><td>Part of the gain, not all of it.</td></tr>
+<tr><td>P2c depth yaw cue only</td><td>0.56 (28/50)</td><td>0.50 (10/20)</td><td>Identical to RGB only. Yaw carries none of the gain.</td></tr>
+</tbody></table></section>
+<section id="limits"><h2>Limits, stated plainly</h2><div class="grid">
+<div class="card"><h3>Simulation only</h3><p>No claim is made about a real robot, real camera noise or real grasp physics.</p></div>
+<div class="card"><h3>Small generalisation split</h3><p>At n = 20 the RGB-D gain (exact p = 0.016) does not survive Holm correction across 28 pairs (p = 0.25).</p></div>
+<div class="card"><h3>Cones still fail</h3><p>On unseen shapes, P2 grasps capsules 4 of 4 but cones 0 of 3.</p></div></div></section>
+</main>
+<footer>Built by Malahil Ghauri · BS Artificial Intelligence, Islamia University of Bahawalpur</footer>
+<script>
+var DATA={
+main:{note:"Main split, 50 paired seeds (0 to 49), same scenes for every condition. Wilson 95% interval for P2 is 0.76 to 0.94; for B0 it is 0.42 to 0.69.",rows:[
+["B0 RGB only",0.56,"28/50"],["P2 RGB-D",0.88,"44/50"],["P3 RGB-D + recovery",0.88,"44/50"],
+["B1 cloning",0.14,"7/50"],["P1 cloning + recovery",0.14,"7/50"],["P2a height cue only",0.90,"45/50"],
+["P2b centre cue only",0.80,"40/50"],["P2c yaw cue only",0.56,"28/50"]]},
+gen:{note:"Generalisation split, 20 paired seeds (100 to 119) with unseen capsule and cone shapes. Small n: treat gaps cautiously.",rows:[
+["B0 RGB only",0.50,"10/20"],["P2 RGB-D",0.85,"17/20"],["P3 RGB-D + recovery",0.85,"17/20"],
+["B1 cloning",0.10,"2/20"],["P1 cloning + recovery",0.10,"2/20"],["P2a height cue only",0.80,"16/20"],
+["P2b centre cue only",0.75,"15/20"],["P2c yaw cue only",0.50,"10/20"]]}};
+function show(k){var d=DATA[k];
+document.getElementById('bars').innerHTML=d.rows.map(function(r){
+return '<div class="bar-row"><span>'+r[0]+'</span><span class="bar" role="img" aria-label="'+r[0]+' success rate '+r[1].toFixed(2)+'"><i style="width:'+(r[1]*100)+'%"></i></span><strong>'+r[1].toFixed(2)+' ('+r[2]+')</strong></div>'}).join('');
+document.getElementById('split-note').textContent=d.note;
+document.querySelectorAll('[data-split]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.split===k?'true':'false')});}
+document.querySelectorAll('[data-split]').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.split)})});
+show('main');
+</script></body></html>
